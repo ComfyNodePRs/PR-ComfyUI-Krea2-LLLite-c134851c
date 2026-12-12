@@ -75,11 +75,11 @@ class Krea2LLLiteApply(io.ComfyNode):
                         'Strength 0 returns the input model unchanged. No VAE input.',
             inputs=[io.Model.Input('model'), LLLiteType.Input('control', optional=True), io.Image.Input('image', optional=True),
                     io.Float.Input('strength', default=1.0, min=0.0, max=10.0, step=0.01,
-                                   tooltip='Control strength (recommended <= 0.80). Try 0.65-0.80 for realistic upscaling, 0.60-0.75 for anime/illustration.'),
+                                   tooltip='Control strength (recommended <= 0.80, e.g. 0.60-0.80).'),
                     io.Float.Input('start_percent', default=0.0, min=0.0, max=1.0, step=0.001,
                                    tooltip='Start step percentage (0.0 = from the first denoising step).'),
                     io.Float.Input('end_percent', default=1.0, min=0.0, max=1.0, step=0.001,
-                                   tooltip='End step percentage (default 1.0 recommended; optionally lower to 0.70-0.85 for extra-smooth flat anime shading).')],
+                                   tooltip='End step percentage (default 1.0 recommended).')],
             outputs=[io.Model.Output()])
 
     @classmethod

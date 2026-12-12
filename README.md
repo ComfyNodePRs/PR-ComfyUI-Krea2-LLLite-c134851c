@@ -35,11 +35,8 @@ Restart ComfyUI and refresh your browser.
 
 ## Recommended Settings
 
-- **`strength`**: **Recommended `≤ 0.80`** (`0.60 – 0.80`) regardless of backbone (`krea2_turbo` or `krea2_raw`).
-- **`start_percent` – `end_percent`**: **`0.0 – 1.0`** *(optionally lower `end_percent` to `0.70 – 0.85` for extra-smooth flat anime shading if needed)*.
-- **Stacking with LoRAs on Turbo**: Raw-trained style/character LoRAs typically work cleanest around `0.70 – 0.80` strength on `krea2_turbo`; chain **Apply Krea2-LLLite Tile** after your LoRA loader.
-- **Optional Color Guide node**: Includes **Apply Krea2 Color Guide**, an experimental Qwen-Image VAE feedback node for reducing color drift without retraining (off by default at `strength = 0.0`).
-- **Scope**: Single-image generation and img2img/tiled upscaling. Edit/reference-latent tokens, multi-frame video, and expanded-input Control-LoRAs are not supported by this node. Only one `Krea2-LLLite` controller per model chain is supported.
+- **`strength`**: Recommended **`≤ 0.80`** (`0.60 – 0.80`), regardless of backbone (`krea2_turbo` or `krea2_raw`).
+- **`start_percent` – `end_percent`**: **`0.0 – 1.0`**.
 
 ---
 
