@@ -79,7 +79,7 @@ class Krea2LLLiteApply(io.ComfyNode):
                     io.Float.Input('start_percent', default=0.0, min=0.0, max=1.0, step=0.001,
                                    tooltip='Start step percentage (0.0 = from the first denoising step).'),
                     io.Float.Input('end_percent', default=1.0, min=0.0, max=1.0, step=0.001,
-                                   tooltip='End step percentage. Try 0.65-0.75 for smooth anime/cel-shaded styles; 0.85-1.0 for realistic photos.')],
+                                   tooltip='End step percentage (default 1.0 recommended; optionally lower to 0.70-0.85 for extra-smooth flat anime shading).')],
             outputs=[io.Model.Output()])
 
     @classmethod

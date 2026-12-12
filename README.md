@@ -36,13 +36,13 @@ Restart ComfyUI and refresh your browser.
 
 ## Recommended Settings
 
-> Keep **`strength ≤ 0.80`** (`0.60 – 0.80`) for the cleanest balance of structure locking and natural texture.
+> Keep **`strength ≤ 0.80`** (`0.60 – 0.80`) with **`end_percent = 1.0`** for the cleanest balance of structure locking and sharp details.
 
 | Scenario | Backbone | `strength` | `start_percent` – `end_percent` | Steps / CFG |
 | :--- | :--- | :---: | :---: | :--- |
-| **Realistic / Photo Upscale & Cleanup** | `krea2_turbo_bf16` | `0.65 – 0.80` | `0.0 – 0.85` (or `1.0`) | `8 – 12`, `cfg = 1.0` |
+| **Realistic / Photo Upscale & Cleanup** | `krea2_turbo_bf16` | `0.65 – 0.80` | `0.0 – 1.0` | `8 – 12`, `cfg = 1.0` |
 | **Realistic / Maximum Fidelity** | `krea2_raw_bf16` | `0.70 – 0.80` | `0.0 – 1.0` | `20 – 28` |
-| **Anime / Cel-Shaded / Smooth Illustration** | `krea2_turbo_bf16` | `0.60 – 0.75` | `0.0 – 0.65` ~ `0.75` | `10 – 12`, `cfg = 1.0` |
+| **Anime / Cel-Shaded / Smooth Illustration** | `krea2_turbo_bf16` | `0.60 – 0.75` | `0.0 – 1.0` *(optional `0.70–0.85`)* | `10 – 12`, `cfg = 1.0` |
 
 ### Notes
 - **Smooth anime / cel-shaded art**: Setting `end_percent` to `0.65 – 0.75` (with `10–12` steps on Turbo) locks layout and lineart cleanly while letting the final steps render smooth skin/shading.
