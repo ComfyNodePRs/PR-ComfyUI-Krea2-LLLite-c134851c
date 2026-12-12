@@ -1,0 +1,13 @@
+[project]
+name = "comfyui-krea2-lllite"
+version = "1.0.0"
+description = "Independent RGB LLLite Tile ControlNet nodes for Krea 2 in ComfyUI"
+readme = "README.md"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Xabsurd/ComfyUI-Krea2-LLLite"
+
+[tool.comfy]
+DisplayName = "ComfyUI-Krea2-LLLite"

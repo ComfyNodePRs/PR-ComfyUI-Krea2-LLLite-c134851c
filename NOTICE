@@ -1,0 +1,15 @@
+Krea2-LLLite Tile
+
+Adapts the MOSS-LLLite independent RGB control design to Krea2.
+Imports AnimaLLLiteConditioning and AnimaLLLiteModule from ComfyUI and adapts
+ComfyUI's native Krea2 attention forward path, retaining grouped KV heads,
+normalization, RoPE, output gates and attention patches.
+
+The optional Color Guide adapts MOSS decoder-feedback color compensation to
+Krea2 and its Qwen-Image/Wan2.1 latent space.
+
+Upstream: https://github.com/Comfy-Org/ComfyUI
+Sources: comfy/ldm/anima/lllite.py and comfy/ldm/krea2/model.py
+Upstream license: GNU General Public License, version 3.
+Upstream copyright notices and licenses remain applicable.
+This package includes inference code only; model weights have separate terms.
