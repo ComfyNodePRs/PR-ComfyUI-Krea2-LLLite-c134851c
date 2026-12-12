@@ -35,8 +35,10 @@ Restart ComfyUI and refresh your browser.
 
 ## Recommended Settings
 
-- **`strength`**: Recommended **`≤ 0.80`** (`0.60 – 0.80`), regardless of backbone (`krea2_turbo` or `krea2_raw`).
-- **`start_percent` – `end_percent`**: **`0.0 – 1.0`**.
+- **`strength`**: **Recommended `<= 0.80`** (`0.60 - 0.80`) regardless of backbone (`krea2_turbo` or `krea2_raw`).
+- **`start_percent` - `end_percent`**: **`0.0 - 1.0`**.
+- **Optional Color Guide node**: Includes **Apply Krea2 Color Guide**, an experimental Qwen-Image VAE feedback node for reducing color drift without retraining (off by default at `strength = 0.0`).
+- **Scope**: Single-image generation and img2img/tiled upscaling. Edit/reference-latent tokens, multi-frame video, and expanded-input Control-LoRAs are not supported by this node. Only one `Krea2-LLLite` controller per model chain is supported.
 
 ---
 
